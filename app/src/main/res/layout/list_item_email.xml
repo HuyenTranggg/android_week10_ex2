@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="16dp"
+    android:paddingTop="12dp"
+    android:paddingEnd="16dp"
+    android:paddingBottom="12dp">
+
+    <TextView
+        android:id="@+id/sender_image"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="@drawable/circle_background"
+        android:gravity="center"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:backgroundTint="@color/sender_blue"
+        tools:text="E" />
+
+    <TextView
+        android:id="@+id/sender_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/gmail_text_primary"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@+id/email_time"
+        app:layout_constraintStart_toEndOf="@id/sender_image"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="Edurila.com" />
+
+    <TextView
+        android:id="@+id/email_subject"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/gmail_text_secondary"
+        app:layout_constraintEnd_toStartOf="@+id/star_icon"
+        app:layout_constraintStart_toStartOf="@id/sender_name"
+        app:layout_constraintTop_toBottomOf="@id/sender_name"
+        tools:text="$19 Only (First 10 spots) - Bestselling..." />
+
+    <TextView
+        android:id="@+id/email_preview"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/gmail_text_secondary"
+        app:layout_constraintEnd_toStartOf="@+id/star_icon"
+        app:layout_constraintStart_toStartOf="@id/sender_name"
+        app:layout_constraintTop_toBottomOf="@id/email_subject"
+        tools:text="Are you looking to Learn Web Designin..." />
+
+    <TextView
+        android:id="@+id/email_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:textColor="@color/gmail_text_secondary"
+        android:textSize="12sp"
+        app:layout_constraintBaseline_toBaselineOf="@id/sender_name"
+        app:layout_constraintEnd_toEndOf="parent"
+        tools:text="12:34 PM" />
+
+    <ImageView
+        android:id="@+id/star_icon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_marginStart="8dp"
+        android:src="@drawable/ic_star_outline"
+        app:layout_constraintBottom_toBottomOf="@id/email_preview"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/email_subject"
+        app:tint="@color/gmail_text_secondary" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

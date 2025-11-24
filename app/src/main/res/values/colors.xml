@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- Gmail Colors -->
+    <color name="gmail_red">#D93025</color>
+    <color name="gmail_text_primary">#202124</color>
+    <color name="gmail_text_secondary">#5F6368</color>
+    <color name="gmail_banner_background">#F1F3F4</color>
+
+    <!-- Sender Colors -->
+    <color name="sender_blue">#4285F4</color>
+    <color name="sender_orange">#F09300</color>
+    <color name="sender_green">#1E8E3E</color>
+    <color name="sender_gray">#5F6368</color>
+    <color name="sender_light_green">#81C995</color>
+</resources>
